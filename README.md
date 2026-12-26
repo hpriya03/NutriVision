@@ -2,6 +2,10 @@
 
 Food image understanding and nutrition estimation with BLIP-2 and LoRA fine-tuning.
 
+**[See example results](https://hpriya03.github.io/NutriVision/)**: food photos with the model's answers before and after fine-tuning, next to the correct values.
+
+[![NutriVision results page](docs/images/preview.png)](https://hpriya03.github.io/NutriVision/)
+
 **Highlights:** LoRA fine-tuning of BLIP-2 (Flan-T5-XL) on Nutrition5K cut calorie error from 153 to 92 kcal while answering for almost every dish (506/507, up from 356/507 zero-shot), more than doubled ingredient F1 (0.29 → 0.66), and reached 84% accuracy on trained dietary question types. A rule-based post-filter raised accuracy on 8 never-seen question types from 61% to 80%.
 
 Given a photo of a plate of food, NutriVision:
@@ -194,6 +198,6 @@ The demo needs the LoRA checkpoints in `checkpoints/v2_lora_flan-t5-xl_{target}/
 
 ## Acknowledgements
 
-- [Nutrition5K](https://github.com/google-research-datasets/Nutrition5k) — Thames et al., CVPR 2021
+- [Nutrition5K](https://github.com/google-research-datasets/Nutrition5k) — Thames et al., CVPR 2021. The food photos in `docs/` are from this dataset, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [BLIP-2](https://huggingface.co/Salesforce/blip2-flan-t5-xl) — Li et al., ICML 2023
 - [LoRA](https://arxiv.org/abs/2106.09685) — Hu et al., ICLR 2022
